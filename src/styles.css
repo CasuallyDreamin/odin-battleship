@@ -1,0 +1,33 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 40px); /* 10 columns */
+  grid-template-rows: repeat(10, 40px);    /* 10 rows */
+  gap: 2px;
+  margin: 0 20px;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  background-color: #cce5ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cell.hit {
+  background-color: #ff4d4d;
+}
+
+.cell.miss {
+  background-color: #e0e0e0;
+}
